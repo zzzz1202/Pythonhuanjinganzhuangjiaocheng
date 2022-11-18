@@ -12,7 +12,7 @@ $schema: Dialog
         说:
         - 和刚才下载安装Python解释器的步骤差不多，我们依旧需要先下载对应的安装包。
         - 不过，市面上很多专业编辑器都是付费的，这里我直接给你准备了一个免费的安装包。
-        - 点击右边👉[这个链接](https://res.pandateacher.com/VSCodeUserSetup-x64-1.66.0.exe)，你就可以下载VS Code编辑器了。
+        - 点击右边👉[这个链接](https://res.pandateacher.com/VSCode-darwin-universal.zip)，你就可以下载VS Code编辑器了。
         - 趁着电脑下载的时候，你可以再次休息一会儿。
     - 图片:
         地址: https://res.pandateacher.com/ICG4K5161652776573738.gif
