@@ -16,13 +16,10 @@ $schema: Dialog
         名词解释:
           - 名词: VSCode
             解释: 一款新手友好的Python编辑器
-    - 发言:
-        谁: 吴枫
-        说:
          - 不用感到担心，VSCode是一款新手友好的Python编辑器。
          - 很多同学自己搜索资料安装python，往往会遇到很多问题，比如下面这些👇
     - 图片:
-          地址: https://static.pandateacher.com/jsvRC-CN1r3fli5W_HLfK.png
+        地址: https://static.pandateacher.com/jsvRC-CN1r3fli5W_HLfK.png
     - 发言:
         谁: 吴枫
         说:
